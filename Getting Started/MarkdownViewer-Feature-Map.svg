@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" role="img" aria-labelledby="title description">
+  <title id="title">MarkdownViewer rendering flow</title>
+  <desc id="description">Markdown source passes through conversion and styling before appearing in the WinForms viewer.</desc>
+  <rect width="860" height="250" rx="18" fill="#f3f6fb"/>
+  <text x="430" y="42" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#17365d">From Markdown to a styled document</text>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <rect x="38" y="82" width="220" height="112" rx="12" fill="#ffffff" stroke="#9bb7d5" stroke-width="2"/>
+    <text x="148" y="119" font-size="17" font-weight="700" fill="#17365d">1. Source</text>
+    <text x="148" y="151" font-size="14" fill="#334e68">Text, file, or URL</text>
+    <text x="148" y="174" font-size="14" fill="#334e68">with relative images</text>
+
+    <path d="M270 138h58m-12-10 12 10-12 10" fill="none" stroke="#4779a8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="337" y="82" width="220" height="112" rx="12" fill="#ffffff" stroke="#9bb7d5" stroke-width="2"/>
+    <text x="447" y="119" font-size="17" font-weight="700" fill="#17365d">2. Convert</text>
+    <text x="447" y="151" font-size="14" fill="#334e68">Markdown elements</text>
+    <text x="447" y="174" font-size="14" fill="#334e68">become structured HTML</text>
+
+    <path d="M569 138h58m-12-10 12 10-12 10" fill="none" stroke="#4779a8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="636" y="82" width="186" height="112" rx="12" fill="#e8f1fb" stroke="#4779a8" stroke-width="2"/>
+    <text x="729" y="119" font-size="17" font-weight="700" fill="#17365d">3. Display</text>
+    <text x="729" y="151" font-size="14" fill="#334e68">Theme + element</text>
+    <text x="729" y="174" font-size="14" fill="#334e68">styles in WinForms</text>
+  </g>
+</svg>
